@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>expense tracker</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Expense Tracker</h1>
+
+      <!-- Balance -->
+      <div class="balance-box">
+        <h3>Your Balance</h3>
+        <h2 id="balance">₹0</h2>
+      </div>
+
+      <!-- Income / Expense -->
+      <div class="summary">
+        <div class="income-box">
+          <h4>Income</h4>
+          <p id="income">₹0</p>
+        </div>
+        <div class="expense-box">
+          <h4>Expense</h4>
+          <p id="expense">₹0</p>
+        </div>
+      </div>
+
+      <!-- Transaction List -->
+      <h3>History</h3>
+      <ul id="list"></ul>
+
+      <!-- Add Transaction -->
+      <h3>Add New Transaction</h3>
+      <form class="form">
+        <input type="text" placeholder="Enter description..." />
+        <input type="number" placeholder="Enter amount (+/-)..." />
+        <button type="submit">Add Transaction</button>
+      </form>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>

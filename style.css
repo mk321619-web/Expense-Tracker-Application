@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #f4f6fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container */
+.container {
+  width: 350px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Balance */
+.balance-box {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.balance-box h2 {
+  font-size: 28px;
+}
+
+/* Summary */
+.summary {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.income-box,
+.expense-box {
+  width: 48%;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.income-box {
+  background: #e6fffa;
+  color: #0f9d58;
+}
+
+.expense-box {
+  background: #ffecec;
+  color: #d93025;
+}
+
+/* List */
+ul {
+  list-style: none;
+  max-height: 150px;
+  overflow-y: auto;
+  margin-bottom: 15px;
+}
+
+ul li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+
+.delete-btn {
+  padding: 2px 5px;
+  border: none;
+  background-color: transparent;
+  font-size: 16px;
+  color: rgb(149, 142, 142);
+  cursor: pointer;
+}
+
+/* Income / Expense style */
+li.plus {
+  border-right: 5px solid #0f9d58;
+}
+
+li.minus {
+  border-right: 5px solid #d93025;
+}
+
+/* Form */
+.form input {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.form button {
+  width: 100%;
+  padding: 10px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.form button:hover {
+  background: #5a67d8;
+}
